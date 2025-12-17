@@ -1,0 +1,9 @@
+# Exclude large audio files
+public/audio/*.mp3
+public/audio/compressed/*.mp3
+
+# Exclude backend
+backend/
+
+# Exclude node_modules
+node_modules/
